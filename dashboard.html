@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard</title>
+   <link rel="stylesheet" href="stylePage.css"> 
+</head>
+<body>
+    
+    <div class="container">
+              <aside>
+             <div class = "logo">   
+             <img src="https://www.capminds.com/wp-content/uploads/2025/03/Capminds-logo-with-text-2-1.svg" alt="CapMinds Logo">
+             </div>
+             
+          
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html"> Calendar</a>
+                    </li>
+                    <li>
+                        <a href="dashbord.html"> DashBoard</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main>
+            <header>
+    <button>+BookAppoinment</button>
+                <input type="search" name="" id="patient-name" placeholder="Patient Search">
+                 <input type="search" name="" id="doctor-name" placeholder="Doctor Search">
+                 <input type="date" id="filterDate1"> <span>-</span> <input type="date" id="filterDate2">
+                 <button type="submit">Update</button>
+            </header>
+
+            <section class="dashbord-section">
+
+
+                <div id="appointmentList"></div>
+
+                </div>
+            </section> 
+
+            <div class="model" id ="appoinmentmodel">
+             <div class="model-content">
+            <h2>Schedule Appoinment</h2>
+            <form>
+              <div class="form-row">
+                <div class="form-group">
+                  
+                  <select id="patientName">
+                    <option value="" selected disabled> Patient Name</option>
+                    <option>Henry James</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <select id="doctorName">
+                    <option value="" selected disabled>Doctor Name</option>
+                    <option>James Marry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <select id="hospitalName">
+                    <option value="" selected disabled>Hospital Name</option>
+                    <option>Salus Center (General Hospital)</option>
+                    <option>Ultracare (General Hospital)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <select id="specialty">
+                    <option value="" selected disabled>Specialty</option>
+                    <option>Dermatology</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="date" id="date" placeholder="Select Date" />
+                </div>
+
+                <div class="form-group">
+                  <input type="time" id="time" placeholder="Select Time" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div>
+                  <label for="reason">Reason</label>
+                  <textarea id="reason"></textarea>
+                </div>
+
+                <div class="button-group">
+                  <button type="button" id="cancelbutton">Cancel</button>
+                  <button type="submit" id ="save">Save</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        </main>
+
+
+    </div>
+    <script src="dashscript.js"></script>
+</body>
+</html>
